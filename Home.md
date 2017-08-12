@@ -5,11 +5,11 @@ Software: Ethereum
 Consensus: Proof-of-Authority
 
 Glossar:
-Geth: CLI Ethereum client to interact with ethereum network
-Private/Testnet: separate from the ethereum public chain. Useful for testing DApps.
-DApps: Distributed Apps. Apps backed and running by Blockchain
-Genesis Block: first block. hard coded into clients
-Consensus Algorithm: Get agreement along nodes of network. Ethereum's consensus algorithm ensures that no other node will agree with your version of the blockchain unless they have the same genesis block.
+- Geth: CLI Ethereum client to interact with ethereum network
+- Private/Testnet: separate from the ethereum public chain. Useful for testing DApps.
+- DApps: Distributed Apps. Apps backed and running by Blockchain
+- Genesis Block: first block. hard coded into clients
+- Consensus Algorithm: Get agreement along nodes of network. Ethereum's consensus algorithm ensures that no other node will agree with your version of the blockchain unless they have the same genesis block.
 
 Core Steps:
 Create custom genesis file
