@@ -18,9 +18,8 @@ Define custom networkID
 (Disable) node discovery
 
 
-Tutorials:
-Tutorial for Proof-of-Existence: https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05
-
+Tutorials:  
+Tutorial for Proof-of-Existence: https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05  
 Install Geth client: https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Mac
 
  
