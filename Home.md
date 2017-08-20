@@ -17,6 +17,10 @@ Install client test network
 Start private network:  
 `node_modules/.bin/testrpc `
 
+Create Contract:
+
+Install solc
+`npm install solc `
 
 Tutorials:  
 Tutorial for Voting Dapp: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2  
