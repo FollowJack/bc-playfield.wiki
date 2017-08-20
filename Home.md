@@ -14,7 +14,7 @@ Glossar:
 Core Steps:
 Install client test network
 
-Start private network:
+Start private network:  
 `node_modules/.bin/testrpc `
 
 
