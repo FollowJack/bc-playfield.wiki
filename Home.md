@@ -12,10 +12,10 @@ Glossar:
 - Consensus Algorithm: Get agreement along nodes of network. Ethereum's consensus algorithm ensures that no other node will agree with your version of the blockchain unless they have the same genesis block.
 
 Core Steps:
-Create custom genesis file
-Use custom data directory
-Define custom networkID
-(Disable) node discovery
+Install client test network
+
+Start private network:
+`node_modules/.bin/testrpc `
 
 
 Tutorials:  
