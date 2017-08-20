@@ -19,7 +19,7 @@ Start private network:
 
 Create Contract:
 
-Install solc
+Install solc:  
 `npm install solc `
 
 Tutorials:  
