@@ -19,6 +19,7 @@ Define custom networkID
 
 
 Tutorials:  
+Tutorial for Voting Dapp: https://medium.com/@mvmurthy/full-stack-hello-world-voting-ethereum-dapp-tutorial-part-1-40d2d0d807c2  
 Tutorial for Proof-of-Existence: https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05  
 Install Geth client: https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Mac
 
