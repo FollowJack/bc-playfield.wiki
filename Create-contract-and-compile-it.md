@@ -23,4 +23,4 @@ compiledCode.contracts[‘:Voting’].bytecode: This is the bytecode you get whe
 compiledCode.contracts[‘:Voting’].interface: This is an interface or template of the contract (called abi) which tells the contract user what methods are available in the contract. Whenever you have to interact with the contract in the future, you will need this abi definition. You can read more details about ABI here
 
 Questions: 
-- What happens if deploy 2 times the same contract.
+- What happens if deploy 2 times the same contract?
